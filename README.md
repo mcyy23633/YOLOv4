@@ -33,3 +33,50 @@ make
 ## 注意
 
 - `darknet-master/results/` 目前只有一個空的 `tmp.txt`，沒有訓練結果。
+
+## 研究流程圖、思維圖、時間表
+
+```mermaid
+flowchart TD
+    A["碩士論文：基於 YOLO 模型之自動船舶監測系統"] --> B["選用 YOLOv4 模型家族"]
+    B --> C["取得 darknet 框架原始碼"]
+    C --> D["編譯 darknet"]
+    D --> E["準備 YOLOv4 設定與權重檔"]
+    E --> F["圖片偵測"]
+    E --> G["影片偵測"]
+    E --> H["網路攝影機即時偵測"]
+    F --> I["檢視偵測結果"]
+    G --> I
+    H --> I
+```
+
+```mermaid
+mindmap
+  root((YOLOv4))
+    模型家族
+      YOLOv3
+      YOLOv4
+    darknet 框架
+      訓練程式
+      推論程式
+      編譯設定
+    推論方式
+      圖片偵測
+      影片偵測
+      網路攝影機
+    教學範例
+      Jupyter 教學範例
+    論文應用
+      自動船舶監測
+```
+
+```mermaid
+timeline
+    title YOLOv4 研究與使用順序
+    階段一 : 選定 YOLO 模型家族
+    階段二 : 取得 darknet 框架原始碼
+    階段三 : 編譯 darknet
+    階段四 : 準備設定與權重檔
+    階段五 : 執行圖片與影片偵測
+    階段六 : 網路攝影機即時偵測
+```

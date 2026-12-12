@@ -18,7 +18,7 @@ darknet 框架的完整原始碼，包含訓練與推論程式（`src/`）、`Ma
 
 ## examples
 
-- `tutorial.ipynb`：darknet 的 Jupyter 教學範例。
+- `tutorial.ipynb`：Ultralytics YOLOv8 的 Jupyter 教學範例，不是 darknet 教學。
 
 ## 使用方式
 
